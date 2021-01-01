@@ -1,4 +1,4 @@
-``` java
+``` ini
 [initValues]
 modules_dir = modules/
 scripts_dir = scripts/
