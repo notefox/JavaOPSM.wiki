@@ -8,7 +8,7 @@ logger_dir = logging/
 ;; [module]
 ;; name = processName (needed)
 ;; file = fileName (needed)
-;; type = single/project/script (needed)
+;; type = single/precompile/script (needed)
 ;; communication = none/socket (only needed if not script)
 
 ;; port = any int (only needed if communication socket)
