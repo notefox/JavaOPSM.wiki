@@ -3,7 +3,7 @@
 name = cProgram
 file = PathToFile
 compiler = ./executable
-type = project
+type = precompile
 parameter = any
 build = gcc -o executable codeFile.c
 ```
